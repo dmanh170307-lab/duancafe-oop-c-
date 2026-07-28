@@ -1,0 +1,80 @@
+[
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\main.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\main.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/main.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Topping.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Topping.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Topping.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Topping.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Product.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Product.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Product.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Product.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Beverage.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Beverage.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Beverage.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Beverage.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Cake.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Cake.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Cake.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Cake.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\IceCream.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\IceCream.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/IceCream.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/IceCream.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\repository\\FileRepository.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\repository\\FileRepository.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/repository/FileRepository.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/repository/FileRepository.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\view\\CafeView.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\view\\CafeView.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/view/CafeView.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/view/CafeView.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\controller\\CafeController.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\controller\\CafeController.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/controller/CafeController.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/controller/CafeController.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Employee.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Employee.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Employee.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Employee.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Customer.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Customer.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Customer.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Customer.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Payment.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Payment.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Payment.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Payment.cpp.obj"
+},
+{
+  "directory": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++23 -fdiagnostics-color=always -o CMakeFiles\\duan.dir\\source\\model\\Order.cpp.obj -c C:\\Users\\ducma\\CLionProjects\\duan\\source\\model\\Order.cpp",
+  "file": "C:/Users/ducma/CLionProjects/duan/source/model/Order.cpp",
+  "output": "C:/Users/ducma/CLionProjects/duan/cmake-build-debug/CMakeFiles/duan.dir/source/model/Order.cpp.obj"
+}
+]
